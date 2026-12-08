@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // A compact line-and-dot chart in the Pocus visual language. Values are
 // minutes; hover is reported to the panel, which owns the footer detail.
@@ -8,9 +9,9 @@ Item {
 
   property var values: []
   property var labels: []
-  property color lineColor: Color.foreground
-  property color dotColor: Color.accent
-  property color labelColor: Color.foreground
+  property color lineColor: Commons.Color.foreground
+  property color dotColor: Commons.Color.accent
+  property color labelColor: Commons.Color.foreground
   property bool areaFill: false
   property int hoveredIndex: -1
 

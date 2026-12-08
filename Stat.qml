@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // One compact metric in the heatmap page summary row.
 Item {
@@ -7,8 +8,8 @@ Item {
 
   property string label: ""
   property string value: ""
-  property color valueColor: Color.foreground
-  property color labelColor: Util.alpha(Color.foreground, 0.30)
+  property color valueColor: Commons.Color.foreground
+  property color labelColor: Util.alpha(Commons.Color.foreground, 0.30)
 
   implicitHeight: labelText.implicitHeight + valueText.implicitHeight + Style.space(3)
   height: implicitHeight

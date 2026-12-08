@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // A small mug that fills while Pocus is tracking and drains when it stops.
 // The liquid surface waves and bubbles rise while the panel is open; the bar
@@ -10,8 +11,8 @@ Item {
   property real level: 0          // 0 = empty, 1 = full
   property bool active: false
   property bool animateWaves: true
-  property color ink: Color.foreground
-  property color liquid: Color.accent
+  property color ink: Commons.Color.foreground
+  property color liquid: Commons.Color.accent
 
   property real shownLevel: 0
   property real phase: 0

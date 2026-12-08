@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Pocus.js" as Pocus
 
@@ -47,9 +48,9 @@ Panel {
     return out
   }
 
-  readonly property color fg: Color.popups.text
-  readonly property color accent: Color.accent
-  readonly property color urgent: Color.urgent
+  readonly property color fg: Commons.Color.popups.text
+  readonly property color accent: Commons.Color.accent
+  readonly property color urgent: Commons.Color.urgent
   readonly property color muted: Util.alpha(fg, 0.55)
   readonly property color faint: Util.alpha(fg, 0.30)
   readonly property color hairline: Util.alpha(fg, 0.10)

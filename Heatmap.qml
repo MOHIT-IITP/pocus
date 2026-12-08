@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import "Pocus.js" as Pocus
 
 // GitHub-style contribution grid, sized compactly to the panel. Data comes straight
@@ -11,7 +12,7 @@ Item {
   property var weeks: []
   property var monthLabels: []
   property int weekCount: 52
-  property color ink: Color.foreground
+  property color ink: Commons.Color.foreground
   property string activeKey: ""
   property string hoveredKey: ""
 

@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Pocus.js" as Pocus
 
@@ -23,7 +24,7 @@ BarWidget {
 
   readonly property bool opened: panelLoader.item ? panelLoader.item.opened === true : false
   readonly property bool tracking: service ? service.running : false
-  readonly property color foreground: bar ? bar.barForeground : Color.foreground
+  readonly property color foreground: bar ? bar.barForeground : Commons.Color.foreground
 
   readonly property string barText: service ? Pocus.formatDuration(service.productiveSeconds) : "0m"
   readonly property string tooltipText: {
